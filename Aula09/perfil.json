@@ -1,0 +1,22 @@
+{
+    "perfis": [
+        {
+            "nome": "Ana Silva",
+            "idade": 24,
+            "profissao": "Designer",
+            "cidade": "Recife"
+        },
+        {
+            "nome": "Carlos Souza",
+            "idade": 31,
+            "profissao": "Engenheiro de Software",
+            "cidade": "São Paulo"
+        },
+        {
+            "nome": "Mariana Lima",
+            "idade": 28,
+            "profissao": "Professora",
+            "cidade": "Fortaleza"
+        }
+    ]
+}
